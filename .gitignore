@@ -1,0 +1,5 @@
+.DS_Store
+*.rbxl.lock
+*.lock
+exports/*
+!exports/.gitkeep
